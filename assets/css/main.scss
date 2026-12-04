@@ -232,7 +232,7 @@
     margin: 1.5rem 0 3rem;
     a { display: flex; align-items: center; justify-content: center; height: 96px; padding: 12px; }
     img { max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain; box-shadow: none !important; }
-    @include breakpoint($medium) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    @include breakpoint($medium) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 .homepage-nav {
