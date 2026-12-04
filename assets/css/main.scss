@@ -232,6 +232,11 @@
     margin: 1.5rem 0 3rem;
     a { display: flex; align-items: center; justify-content: center; height: 96px; padding: 12px; }
     img { max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain; box-shadow: none !important; }
+    // The official Waterloo artwork has built-in clear space.
+    .waterloo-logo {
+        padding: 0;
+        img { width: 100%; max-width: 300px; max-height: none; }
+    }
     @include breakpoint($medium) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 

@@ -104,6 +104,6 @@ I am actively seeking **research collaborations, research internship opportuniti
   <a href="https://hkust.edu.hk/" aria-label="HKUST"><img src="images/experience/hkust.webp" alt="HKUST logo" loading="lazy"></a>
   <a href="https://www.alibabacloud.com/" aria-label="Alibaba Cloud"><img src="images/experience/alibaba-cloud.png" alt="Alibaba Cloud logo" loading="lazy"></a>
   <a href="https://www.ncl.ac.uk/" aria-label="Newcastle University"><img src="images/experience/newcastle-university.png" alt="Newcastle University logo" loading="lazy"></a>
-  <a href="https://uwaterloo.ca/" aria-label="University of Waterloo"><img src="images/experience/university-of-waterloo.png" alt="University of Waterloo logo" loading="lazy" width="400" height="160"></a>
+  <a class="waterloo-logo" href="https://uwaterloo.ca/" aria-label="University of Waterloo"><img src="images/experience/university-of-waterloo-horizontal.png" alt="University of Waterloo logo" loading="lazy" width="1050" height="421"></a>
   <a href="https://www.pku.edu.cn/" aria-label="Peking University"><img src="images/experience/peking-university.png" alt="Peking University logo" loading="lazy" width="394" height="111"></a>
 </div>
