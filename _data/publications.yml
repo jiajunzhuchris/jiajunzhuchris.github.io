@@ -37,19 +37,17 @@ published:
 
 manuscripts:
   - id: dms
-    title: Alibaba Cloud DMS
-    title_url: https://www.aliyun.com/product/dms
-    authors: Alibaba Computing Group
-    venue: Product live
-    status: Manuscript in submission
-    image: images/paper/dms-poster.jpg # Frame at 00:29 from the official video below.
-    video: "https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/en-US/20230625/vyax/DMS%E8%8B%B1%E6%96%87%E7%89%88-2023.6.mp4"
-    alt: Official Alibaba Cloud DMS product introduction
-    project: A publicly available data management platform from Alibaba Cloud.
-    contribution: Major contributor to the accompanying manuscript.
-    media_credit: Official product introduction by Alibaba Cloud.
+    title: "Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance"
+    title_url: https://arxiv.org/abs/2612.10717
+    authors: '<strong>Jiajun Zhu*</strong>, Tianzhen Wang*, <a href="https://binwu.net/">Bin Wu</a>, Yin Li, Yanbei Pang, Yuling Cai, Xueqiang Wu, Longjiu Chen, Fangyuan Zhou, Wenchao Zhou, Xinjun Yang'
+    venue: arXiv · 2026
+    status: Preprint
+    image: images/paper/dms-poster.jpg # Frame at 00:29 from the official product video.
+    alt: Still from the official Alibaba Cloud DMS product introduction video
+    note: "* Equal contribution."
     links:
-      - { label: Official Website, url: "https://www.aliyun.com/product/dms" }
+      - { label: arXiv, url: "https://arxiv.org/abs/2612.10717" }
+      - { label: PDF, url: "https://arxiv.org/pdf/2612.10717" }
   - id: logictree
     title: "LogicTree: Object-Oriented Writing for Structured Human-AI Academic Authoring"
     title_url: https://arxiv.org/abs/2610.38136

@@ -46,6 +46,29 @@ I am actively seeking **research collaborations, research internship opportuniti
 
 <h1 id="projects">Projects</h1>
 
+<article class="paper-box project-card" id="dms-project">
+  <div class="paper-box-image">
+    <div class="media-frame video-frame">
+      <video controls playsinline preload="none" data-reset-to-poster poster="images/paper/dms-poster.jpg" width="1920" height="1080" aria-label="Official Alibaba Cloud DMS product introduction">
+        <source src="https://help-static-aliyun-doc.aliyuncs.com/file-manage-files/en-US/20230625/vyax/DMS%E8%8B%B1%E6%96%87%E7%89%88-2023.6.mp4" type="video/mp4">
+        Your browser does not support this video. <a href="https://www.aliyun.com/product/dms">Visit the official product website.</a>
+      </video>
+      <button class="video-cover" type="button" aria-label="Play Alibaba Cloud DMS introduction video" hidden>
+        <img src="images/paper/dms-poster.jpg" alt="" width="1920" height="1080">
+        <span class="video-cover-play" aria-hidden="true">▶</span>
+      </button>
+    </div>
+    <p class="media-credit">Official product introduction by Alibaba Cloud.</p>
+  </div>
+  <div class="paper-box-text">
+    <div class="work-meta"><span class="work-venue">Alibaba Cloud · ApsaraDB</span><span class="project-date">2026.06–2026.08</span></div>
+    <h3 class="work-title">Alibaba Cloud DMS</h3>
+    <p class="project-summary"><strong>Project.</strong> An extension to Alibaba Cloud Data Management Service that governs how AI agents access enterprise databases through permission checks, SQL validation, approval workflows, and execution controls.</p>
+    <p class="project-summary"><strong>My Contribution.</strong> Led manuscript writing and experimental evaluation, and supported system development and deployment.</p>
+    <div class="work-links"><a href="https://www.aliyun.com/product/dms">Official Website</a><a href="#dms" target="_self">Paper</a></div>
+  </div>
+</article>
+
 <article class="paper-box project-card" id="speaking-project">
   <div class="paper-box-image">
     <a class="media-frame" href="https://cle.hkust.edu.hk/scholarship/knowledge-transfer" aria-label="GAVIS official project introduction"><img src="images/projects/gavis.webp" alt="Official GAVIS project artwork" loading="lazy" decoding="async" width="1373" height="877"></a>
