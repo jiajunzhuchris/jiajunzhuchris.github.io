@@ -7,6 +7,7 @@
 
 # Site Settings
 title                    : "Jiajun Zhu"
+url                      : "https://jiajunzhuchris.github.io"
 description              : "First-year Ph.D. Student"
 major                    : "Individualized Interdisciplinary Program"
 saying                   : "——Stay hungry, stay foolish."
@@ -24,6 +25,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Jiajun Zhu"
+  name_zh          : "朱家骏"
   avatar           : "images/me_512x512.jpg"
   bio              : "The Hong Kong University of Science and Technology"
   location         : "Hong Kong, China"

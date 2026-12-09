@@ -1,6 +1,8 @@
 ---
 permalink: /
 title: ""
+seo_title: "Jiajun Zhu (朱家骏) | HKUST PhD Student"
+description: "Jiajun Zhu (朱家骏) is a PhD student at HKUST researching agentic AI, scientific visualization, and human-AI interaction. Explore his publications and projects."
 excerpt: ""
 author_profile: true
 redirect_from:
@@ -10,7 +12,7 @@ redirect_from:
 
 <h1 id="about-me">About Me</h1>
 
-Nice to meet you! I am a first-year Ph.D. student in the Individualized Interdisciplinary Program (IIP), [Academy of Interdisciplinary Studies](https://ais.hkust.edu.hk/), at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), advised by [Prof. Jun Han](https://stevenhan1991.github.io/) and [Prof. Huamin Qu](http://huamin.org/). My research interests span **Agentic AI, Scientific Visualization, and Human-AI Interaction**. I am interested in controllable AI systems that understand user intent and support interactive exploration and creation. During my Ph.D., I also plan to develop methods for interacting with, predicting, generating, compressing, and rendering complex scientific data to enable efficient scientific analysis and discovery.
+I am **{{ site.author.name }}** (<span lang="zh-Hans">{{ site.author.name_zh }}</span>), a first-year Ph.D. student in the Individualized Interdisciplinary Program (IIP), [Academy of Interdisciplinary Studies](https://ais.hkust.edu.hk/), at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), advised by [Prof. Jun Han](https://stevenhan1991.github.io/) and [Prof. Huamin Qu](http://huamin.org/). My research interests span **Agentic AI, Scientific Visualization, and Human-AI Interaction**. I am interested in controllable AI systems that understand user intent and support interactive exploration and creation. During my Ph.D., I also plan to develop methods for interacting with, predicting, generating, compressing, and rendering complex scientific data to enable efficient scientific analysis and discovery.
 
 Before joining HKUST, I received my bachelor's degree in Computer Science and Technology from Chu Kochen Honors College, [Zhejiang University](https://www.zju.edu.cn/english/), where I worked with [Prof. Yingcai Wu](https://person.zju.edu.cn/en/0014057/847623.html) and [Dr. Di Weng](https://dwe.ng/) at [ZJU IDG Lab](https://zjuidg.org/). I was a visiting research intern at [HKUST VisLab](https://vis.cse.ust.hk/) from July to December 2025, advised by [Prof. Huamin Qu](http://huamin.org/). From June to August 2026, I was a research intern at [Alibaba Cloud](https://www.alibabacloud.com/), mentored by [Dr. Bin Wu](https://binwu.net/).
 

@@ -1,14 +1,13 @@
 <!-- begin SEO -->
-{% if site.url %}
-  {% assign seo_url = site.url %}
-{% endif %}
-{% assign seo_url = seo_url | default: site.github.url %}
+{% assign seo_url = site.url | default: site.github.url %}
 
-{% if site.url %}
-  {% assign canonical_url = page.url | replace: "index.html", "" | prepend: site.url %}
+{% if seo_url %}
+  {% assign canonical_url = page.url | replace: "/index.html", "/" | prepend: seo_url %}
 {% endif %}
 
-<title>{{ site.title }} - Homepage</title>
+{% assign default_seo_title = site.title | append: " - Homepage" %}
+{% assign seo_title = page.seo_title | default: default_seo_title | escape_once %}
+<title>{{ seo_title }}</title>
 
 {% assign seo_description = page.description | default: page.excerpt | default: site.description %}
 {% if seo_description %}
@@ -31,15 +30,47 @@
 
 <meta property="og:locale" content="en">
 <meta property="og:site_name" content="{{ site.title }}">
-<meta property="og:title" content="{{ site.title }}">
+<meta property="og:title" content="{{ seo_title }}">
 
-{% if seo_url %}
-  <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
-  <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
+{% if canonical_url %}
+  <link rel="canonical" href="{{ canonical_url }}">
+  <meta property="og:url" content="{{ canonical_url }}">
 {% endif %}
 
-{% if page.excerpt %}
+{% if seo_description != blank %}
+  <meta name="description" content="{{ seo_description }}">
   <meta property="og:description" content="{{ seo_description }}">
+{% endif %}
+
+{% if page.url == '/' and canonical_url %}
+  {% assign affiliation = site.data.experience.education | first %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": {{ canonical_url | jsonify }},
+    "mainEntity": {
+      "@type": "Person",
+      "@id": {{ canonical_url | append: "#jiajun-zhu" | jsonify }},
+      "name": {{ site.author.name | jsonify }},
+      "alternateName": {{ site.author.name_zh | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "image": {{ site.author.avatar | absolute_url | jsonify }},
+      "affiliation": {
+        "@type": "EducationalOrganization",
+        "name": {{ affiliation.title | jsonify }},
+        "url": {{ affiliation.url | jsonify }}
+      },
+      "sameAs": [
+        {{ site.author.googlescholar | jsonify }},
+        {{ site.author.orcid | jsonify }},
+        {{ site.author.github | prepend: "https://github.com/" | jsonify }},
+        {{ site.author.linkedin | prepend: "https://www.linkedin.com/in/" | jsonify }}
+      ]
+    }
+  }
+  </script>
 {% endif %}
 
 {% if site.twitter.username %}
