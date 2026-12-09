@@ -1,3 +1,6 @@
+# Jiajun Zhu (朱家骏)
+
+This repository hosts the [academic homepage of Jiajun Zhu](https://jiajunzhuchris.github.io/), a PhD student at the Hong Kong University of Science and Technology (HKUST) working on agentic AI, scientific visualization, and human–AI interaction.
 
 <h1 align="center">
 AcadHomepage
