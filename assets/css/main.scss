@@ -207,6 +207,7 @@
     padding: 5px;
     img { width: 100%; height: 100%; object-fit: contain; box-shadow: none !important; }
 }
+.affiliation-icon--microsoft img { width: 70%; height: auto; }
 // Normalize the official ZJU image's white margins within the same icon box.
 .affiliation-icon--padded {
     overflow: hidden;
@@ -221,23 +222,41 @@
     h3 { margin: 0; font-size: 1.04em; line-height: 1.5; }
 }
 .timeline-date { color: #728094; font-size: 0.83em; white-space: nowrap; }
-.page__content .timeline-body p { margin: 0.35rem 0 0; font-size: 0.92em; line-height: 1.65; }
+.page__content .timeline-body p { margin: 0.35rem 0 0; font-size: 0.92em; line-height: 1.65; text-wrap: pretty; }
+.page__content .timeline-body p:first-of-type { text-wrap: balance; }
 .page__content .timeline-detail { color: #607087; font-size: 0.86em; }
 
+.author__study,
+.author__employment { margin: 0 0 1em; }
+.author__employment { text-wrap: balance; }
+.author__employment a { font-weight: 600; text-decoration: none; }
+.author__employment a:hover { text-decoration: underline; }
+
 .experience-logos {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
     gap: 1.25rem;
     margin: 1.5rem 0 3rem;
-    a { display: flex; align-items: center; justify-content: center; height: 96px; padding: 12px; }
+    a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 calc((100% - 1.25rem) / 2);
+        min-width: 0;
+        height: 96px;
+        padding: 8px;
+        @include breakpoint($medium) { flex-basis: calc((100% - 3.75rem) / 4); }
+    }
     img { max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain; box-shadow: none !important; }
+    .microsoft-logo img { width: 80%; max-width: 178px; }
     // The official Waterloo artwork has built-in clear space.
     .waterloo-logo {
         padding: 0;
-        img { width: 100%; max-width: 300px; max-height: none; }
+        overflow: hidden;
+        img { flex-shrink: 0; width: 116%; max-width: 300px; max-height: none; }
     }
-    @include breakpoint($medium) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 .homepage-nav {
@@ -298,6 +317,9 @@
     }
     .author__avatar { width: 75px; }
     .author__content { min-width: 0; padding: 0; }
+    .author__study,
+    .author__employment { margin: 0.15rem 0 0; }
+    .author__major { display: none; }
     .author__urls-wrapper { grid-column: 1 / -1; margin: 0; display: block; cursor: default; }
     .author__urls_sm {
         display: flex;

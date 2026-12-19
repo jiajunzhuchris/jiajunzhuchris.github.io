@@ -1,6 +1,7 @@
 {% if page.author and site.data.authors[page.author] %}
 {% assign author = site.data.authors[page.author] %}{% else %}{% assign author = site.author %}
 {% endif %}
+{% assign employer = site.data.experience.research | where: "title", author.employer | first %}
 
 <div class="profile_box">
 
@@ -11,20 +12,16 @@
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+    {% if site.description %}<p class="author__study">{{ site.description }}</p>{% endif %}
+    {% if site.major %}<p class="author__study author__major">{{ site.major }}</p>{% endif %}
+    {% if employer %}
+      <p class="author__employment"><a href="{{ employer.url }}">{{ employer.sidebar_label | default: employer.title }}</a></p>
+    {% endif %}
   </div>
 
   <div class="author__urls-wrapper">
     <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
     <ul class="author__urls social-icons">
-      {% if site.description %}
-      <li>
-        <div style="white-space: normal; margin-bottom: 1em;">{{ site.description }}</div>
-      </li>
-      {% endif %}
-      {% if site.major %}<li>
-        <div style="white-space: normal; margin-bottom: 1em;">{{ site.major }}</div>
-      </li>
-      {% endif %}
       {% if site.saying %}<li>
         <div style="white-space: normal; margin-bottom: 1em;">{{ site.saying }}</div>
       </li>
@@ -32,7 +29,7 @@
       {% if author.location %}
       <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.location }}</li>
       {% endif %}
-      {% if author.employer %}
+      {% if author.employer and employer == nil %}
       <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.employer }}</li>
       {% endif %}
       {% if author.uri %}

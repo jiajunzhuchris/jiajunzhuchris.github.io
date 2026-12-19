@@ -44,6 +44,7 @@
 
 {% if page.url == '/' and canonical_url %}
   {% assign affiliation = site.data.experience.education | first %}
+  {% assign employer = site.data.experience.research | where: "title", site.author.employer | first %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -62,6 +63,13 @@
         "name": {{ affiliation.title | jsonify }},
         "url": {{ affiliation.url | jsonify }}
       },
+      {% if employer %}
+      "worksFor": {
+        "@type": "Organization",
+        "name": {{ employer.title | jsonify }},
+        "url": {{ employer.url | jsonify }}
+      },
+      {% endif %}
       "sameAs": [
         {{ site.author.googlescholar | jsonify }},
         {{ site.author.orcid | jsonify }},

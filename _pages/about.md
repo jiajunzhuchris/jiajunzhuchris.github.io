@@ -1,8 +1,8 @@
 ---
 permalink: /
 title: ""
-seo_title: "Jiajun Zhu (朱家骏) | HKUST PhD Student"
-description: "Jiajun Zhu (朱家骏) is a PhD student at HKUST researching agentic AI, scientific visualization, and human-AI interaction. Explore his publications and projects."
+seo_title: "Jiajun Zhu (朱家骏) | HKUST PhD Student & MSRA Research Intern"
+description: "Jiajun Zhu (朱家骏) is a PhD student at HKUST and a Research Intern at Microsoft Research Asia, working on agentic AI, scientific visualization, and human-AI interaction."
 excerpt: ""
 author_profile: true
 redirect_from:
@@ -12,14 +12,19 @@ redirect_from:
 
 <h1 id="about-me">About Me</h1>
 
-I am **{{ site.author.name }}** (<span lang="zh-Hans">{{ site.author.name_zh }}</span>), a first-year Ph.D. student in the Individualized Interdisciplinary Program (IIP), [Academy of Interdisciplinary Studies](https://ais.hkust.edu.hk/), at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), advised by [Prof. Jun Han](https://stevenhan1991.github.io/) and [Prof. Huamin Qu](http://huamin.org/). My research interests span **Agentic AI, Scientific Visualization, and Human-AI Interaction**. I am interested in controllable AI systems that understand user intent and support interactive exploration and creation. During my Ph.D., I also plan to develop methods for interacting with, predicting, generating, compressing, and rendering complex scientific data to enable efficient scientific analysis and discovery.
+I am **{{ site.author.name }}** (<span lang="zh-Hans">{{ site.author.name_zh }}</span>), a first-year Ph.D. student in the Individualized Interdisciplinary Program (IIP), [Academy of Interdisciplinary Studies](https://ais.hkust.edu.hk/), at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), advised by [Prof. Jun Han](https://stevenhan1991.github.io/) and [Prof. Huamin Qu](http://huamin.org/).
+
+I am currently a Research Intern in the **Future Media Experience Group** at [Microsoft Research Asia (MSRA)](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) in Beijing, working on [Agentic Media](https://www.microsoft.com/en-us/research/project/agentic-media/).
+
+My research interests span **Agentic AI, Scientific Visualization, and Human-AI Interaction**. I am interested in controllable AI systems that understand user intent and support interactive exploration and creation. During my Ph.D., I also plan to develop methods for interacting with, predicting, generating, compressing, and rendering complex scientific data to enable efficient scientific analysis and discovery.
 
 Before joining HKUST, I received my bachelor's degree in Computer Science and Technology from Chu Kochen Honors College, [Zhejiang University](https://www.zju.edu.cn/english/), where I worked with [Prof. Yingcai Wu](https://person.zju.edu.cn/en/0014057/847623.html) and [Dr. Di Weng](https://dwe.ng/) at [ZJU IDG Lab](https://zjuidg.org/). I was a visiting research intern at [HKUST VisLab](https://vis.cse.ust.hk/) from July to December 2025, advised by [Prof. Huamin Qu](http://huamin.org/). From June to August 2026, I was a research intern at [Alibaba Cloud](https://www.alibabacloud.com/), mentored by [Dr. Bin Wu](https://binwu.net/).
 
-I am actively seeking **research collaborations, research internship opportunities, and visiting or exchange opportunities**. Please feel free to reach out if our research interests overlap.
+I am always open to **research collaborations and visiting or exchange opportunities**. Please feel free to reach out if our research interests overlap.
 
 <h1 id="news">News</h1>
 
+- **[December, 2026]** &nbsp;🎉 I joined [Microsoft Research Asia (MSRA)](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) in Beijing as a Research Intern, working on [Agentic Media](https://www.microsoft.com/en-us/research/project/agentic-media/)!
 - **[September, 2026]** &nbsp;🎓 I started my Ph.D. journey at [HKUST](https://hkust.edu.hk/), advised by [Prof. Jun Han](https://stevenhan1991.github.io/) and [Prof. Huamin Qu](http://huamin.org/)!
 - **[June, 2026]** &nbsp;🏅 I received the **Outstanding Undergraduate Thesis** award at [Zhejiang University](https://www.zju.edu.cn/english/)!
 - **[June, 2026]** &nbsp;☁️ I joined [Alibaba Cloud](https://www.alibabacloud.com/) as a Research Intern, working on agentic databases.
@@ -128,6 +133,7 @@ I am actively seeking **research collaborations, research internship opportuniti
   <a href="https://www.zju.edu.cn/english/" aria-label="Zhejiang University"><img src="images/experience/zhejiang-university.svg" alt="Zhejiang University logo" loading="lazy"></a>
   <a href="https://hkust.edu.hk/" aria-label="HKUST"><img src="images/experience/hkust.webp" alt="HKUST logo" loading="lazy"></a>
   <a href="https://www.alibabacloud.com/" aria-label="Alibaba Cloud"><img src="images/experience/alibaba-cloud.png" alt="Alibaba Cloud logo" loading="lazy"></a>
+  <a class="microsoft-logo" href="https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/" aria-label="Microsoft Research Asia"><img src="images/experience/microsoft.svg" alt="Microsoft logo" loading="lazy"></a>
   <a href="https://www.ncl.ac.uk/" aria-label="Newcastle University"><img src="images/experience/newcastle-university.png" alt="Newcastle University logo" loading="lazy"></a>
   <a class="waterloo-logo" href="https://uwaterloo.ca/" aria-label="University of Waterloo"><img src="images/experience/university-of-waterloo-horizontal.png" alt="University of Waterloo logo" loading="lazy" width="1050" height="421"></a>
   <a href="https://www.pku.edu.cn/" aria-label="Peking University"><img src="images/experience/peking-university.png" alt="Peking University logo" loading="lazy" width="394" height="111"></a>

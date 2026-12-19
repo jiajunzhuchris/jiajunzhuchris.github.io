@@ -15,6 +15,16 @@ education:
     role: B.S. in Computer Science and Technology
     detail: Chu Kochen Honors College · GPA 3.98/4.3
 research:
+  - title: Microsoft Research Asia
+    url: https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/
+    logo: images/experience/microsoft-icon.svg
+    logo_class: affiliation-icon--microsoft
+    alt: Microsoft logo
+    dates: 2026.12–Present
+    role: Research Intern, Future Media Experience Group
+    sidebar_label: Research Intern @ MSRA
+    detail: Beijing, China
+    summary: 'Conducting research on <a href="https://www.microsoft.com/en-us/research/project/agentic-media/">Agentic Media</a>, exploring how AI agents can support interactive media creation and communication.'
   - title: Alibaba Cloud
     url: https://www.alibabacloud.com/
     logo: images/experience/alibaba-cloud.png
